@@ -1,4 +1,4 @@
-## Hi, I am Harshil Makwana based in Jalgaon, India.
+## Hi, I am Harshil Makwana 
 
 ### Languages & Frameworks:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
